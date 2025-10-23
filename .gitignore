@@ -1,10 +1,33 @@
+
+---
+
+## 🛡️ `.gitignore`
+This file tells Git what **not** to upload to GitHub — e.g. virtual environments, databases, large model files.
+
+Use this one 👇
+
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
 venv/
 .env
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+
+# Data & models
 *.db
-app/models/*.pkl
-app/models/*.joblib
+*.sqlite3
+*.pkl
+*.joblib
+app/models/
+
+# System
 .DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+logs/
