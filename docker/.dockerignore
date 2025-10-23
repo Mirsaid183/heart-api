@@ -1,0 +1,67 @@
+# Python cache/build
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Build dirs
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Testing/coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Git/CI
+.git/
+.gitignore
+.cIRCLECI/
+
+# Docker meta
+Dockerfile
+.dockerignore
+
+# Virtual envs & env files
+venv/
+env/
+ENV/
+.env
+.env.bak
+
+# Logs/data
+*.log
+*.db
+data/
+logs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Model artifacts (optional)
+app/models/*.pkl
+app/models/*.joblib
+
+# Docs
+README.md
